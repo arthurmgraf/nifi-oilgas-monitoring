@@ -1,6 +1,6 @@
 # NiFi Oil & Gas Upstream Monitoring Platform
 
-**Production-grade Apache NiFi 2.8 streaming platform** for real-time IoT sensor monitoring of offshore oil & gas platforms. Features 10 specialized NiFi Process Groups, Kafka event backbone, TimescaleDB time-series storage, anomaly detection via NiFi Python Processors, and Grafana real-time dashboards.
+**Portfolio project: an Apache NiFi 2.8 streaming platform** for real-time IoT sensor monitoring of offshore oil & gas platforms. Features 10 specialized NiFi Process Groups, Kafka event backbone, TimescaleDB time-series storage, anomaly detection via NiFi Python Processors, and Grafana real-time dashboards.
 
 ```
 Sensors (250+) → MQTT/REST → NiFi (10 PGs) → Kafka (7 topics) → TimescaleDB → Grafana
@@ -10,12 +10,12 @@ Sensors (250+) → MQTT/REST → NiFi (10 PGs) → Kafka (7 topics) → Timescal
                            Alert Pipeline
 ```
 
-## 🎉 Status: Production Deployed (2026-02-24)
+## Status
 
-✅ **16 services deployed** to production server (15.235.61.251)
+✅ **16 services** in one Docker Compose stack (it ran on a single VPS, since decommissioned; run it locally)
 ✅ **30 security vulnerabilities fixed** (13 CRITICAL, 8 HIGH)
 ✅ **Security grade: D → B+** via platform hardening
-✅ **CI/CD: 100% green** (194 tests passing, all linters)
+✅ **CI/CD:** YAML, JSON and schema validation, Ruff and 64 unit tests
 ✅ **Full HTTPS/SASL/Auth** implementation across all services
 
 ### Architecture Diagrams (open in [Excalidraw](https://excalidraw.com))
@@ -153,7 +153,7 @@ make start
 
 **CI/CD Pipeline:**
 - ✅ 5 jobs: YAML Lint, Python Lint (Ruff), JSON Validation, Schema Validation, Unit Tests
-- ✅ 194 tests passing (61 unit tests + integration + schema validation)
+- ✅ 64 unit tests plus schema and YAML validation
 - ✅ Pre-commit hooks: Gitleaks secret scanning, Ruff formatting
 
 ---

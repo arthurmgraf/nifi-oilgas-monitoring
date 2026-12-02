@@ -40,7 +40,7 @@
       "y": 80,
       "width": 1400,
       "height": 25,
-      "text": "16 Services | Security Grade: B+ | 30 Vulnerabilities Remediated | Server: 15.235.61.251",
+      "text": "16 Services | Security Grade: B+ | 30 Vulnerabilities Remediated",
       "fontSize": 16,
       "fontFamily": 3,
       "textAlign": "left",

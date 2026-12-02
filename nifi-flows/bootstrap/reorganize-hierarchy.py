@@ -10,8 +10,8 @@ Reorganizes 10 flat root-level Process Groups into 5 domain "layers":
   └── 5 - Error Handling       [PG-10]
 
 Usage:
-    python reorganize-hierarchy.py --nifi-url http://15.235.61.251:8080
-    python reorganize-hierarchy.py --nifi-url http://15.235.61.251:8080 --dry-run
+    python reorganize-hierarchy.py --nifi-url http://localhost:8080
+    python reorganize-hierarchy.py --nifi-url http://localhost:8080 --dry-run
 
 Prerequisites:
     - NiFi must be running with the 10 flat PGs already created

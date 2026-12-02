@@ -5,7 +5,7 @@ Fixes two classes of issues:
 1. Parameter Context not inherited by child Process Groups
 2. Unconnected relationships that need auto-termination
 
-Run: python fix-hierarchy-issues.py --nifi-url http://15.235.61.251:8080
+Run: python fix-hierarchy-issues.py --nifi-url http://localhost:8080
 """
 
 import argparse

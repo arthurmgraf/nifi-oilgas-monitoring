@@ -180,7 +180,7 @@ def gen_architecture_overview(logos):
 
     # Title
     elements.append(make_text(80, 30, "NiFi Oil & Gas Upstream Monitoring Platform", font_size=30, color="#000000", width=1500))
-    elements.append(make_text(80, 75, "Production Architecture Overview  |  16 Services  |  Server: 15.235.61.251", font_size=16, color="#4a5568", width=1500))
+    elements.append(make_text(80, 75, "Production Architecture Overview  |  16 Services", font_size=16, color="#4a5568", width=1500))
     elements.append(make_text(80, 105, "Security Grade: B+  |  30 Vulnerabilities Remediated  |  HTTPS + SASL + Auth", font_size=13, color="#6b7280", width=1500))
 
     # Row labels
